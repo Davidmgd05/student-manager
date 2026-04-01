@@ -1,0 +1,7 @@
+[Student]-(View Students)
+[Student]-(Login)
+[Teacher]-(View Students)
+[Teacher]-(Login)
+[Teacher]-(Add Student)
+[Teacher]-(Delete Student)
+[Teacher]-(Edit Student)
